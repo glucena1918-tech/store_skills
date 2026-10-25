@@ -7,9 +7,9 @@ tags:
 - ⚡/nexus_core
 generated:
   by: antigravity/nexus-v5
-  at: '2026-10-21T15:46:40-04:00'
+  at: '2026-10-24T20:06:12-04:00'
 status: active
-updated: 21-10-2026 15:46:40
+updated: 24-10-2026 20:06:12
 ---
 
 # 🧭 ÍNDICE // INCIDENCIAS
@@ -34,6 +34,9 @@ updated: 21-10-2026 15:46:40
 | [[INC-20261010-GMAIL|INC-20261010-GMAIL]] | `documento_conocimiento` | 🟡 `resolved` | 2026-10-10 |
 | [[INC-20261010-JARVIS|INC-20261010-JARVIS]] | `documento_conocimiento` | 🟡 `resolved` | 2026-10-10 |
 | [[INC-20261021-GACETAS|INC-20261021-GACETAS]] | `documento_conocimiento` | 🟡 `resolved` | 2026-10-21 |
-| [[INC-20261024-HOTMIC|INC-20261024-HOTMIC]] | `documento_conocimiento` | ⚪ `completed` | 2026-10-24 |
+| [[INC-20261024-HOTMIC|INC-20261024-HOTMIC]] | `documento_conocimiento` | 🟡 `resolved` | 2026-10-24 |
+| [[INC-20261025-TELEGRAM|INC-20261025-TELEGRAM]] | `documento_conocimiento` | 🟡 `resolved` | 2026-10-25 |
+| [[INC-20261025-DRIVE-OAUTH|INC-20261025-DRIVE-OAUTH]] | `documento_conocimiento` | 🟡 `resolved` | 2026-10-25 |
 
 <!-- OKF_INVENTORY_END -->
+
