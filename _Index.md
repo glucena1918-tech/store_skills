@@ -7,9 +7,9 @@ tags:
 - ⚡/nexus_core
 generated:
   by: antigravity/nexus-v5
-  at: '2026-10-24T20:06:12-04:00'
+  at: '2026-10-29T19:41:46-04:00'
 status: active
-updated: 24-10-2026 20:06:12
+updated: 29-10-2026 19:41:46
 ---
 
 # 🧭 ÍNDICE // STORE SKILLS
@@ -48,7 +48,7 @@ updated: 24-10-2026 20:06:12
 
 ### 📁 Subcarpetas & Módulos Derivados
 - 📂 **[[api/_Index.md|api]]** — (9 elementos)
-- 📂 **[[incidencias/_Index.md|incidencias]]** — (9 elementos)
+- 📂 **[[incidencias/_Index.md|incidencias]]** — (11 elementos)
 - 📂 **[[scratch/_Index.md|scratch]]** — (2 elementos)
 - 📂 **[[scripts/_Index.md|scripts]]** — (4 elementos)
 - 📂 **[[src/_Index.md|src]]** — (8 elementos)
