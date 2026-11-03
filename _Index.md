@@ -7,9 +7,9 @@ tags:
 - ⚡/nexus_core
 generated:
   by: antigravity/nexus-v5
-  at: '2026-11-01T16:22:58-04:00'
+  at: '2026-11-01T16:28:52-04:00'
 status: active
-updated: 01-11-2026 16:22:58
+updated: 01-11-2026 16:28:52
 ---
 
 # 🧭 ÍNDICE // STORE SKILLS
