@@ -7,9 +7,9 @@ tags:
 - ⚡/nexus_core
 generated:
   by: antigravity/nexus-v5
-  at: '2026-11-15T16:12:13-04:00'
+  at: '2026-11-22T16:27:38-04:00'
 status: active
-updated: 15-11-2026 16:12:13
+updated: 22-11-2026 16:27:38
 ---
 
 # 🧭 ÍNDICE // API
